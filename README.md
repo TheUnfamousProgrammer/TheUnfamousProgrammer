@@ -1,76 +1,67 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0D0D0D&height=180&section=header&text=Mouhib%20Amin&fontSize=50&fontColor=FFFFFF&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0D0D0D&height=160&section=header&text=Mouhib%20Amin&fontSize=46&fontColor=FFFFFF&animation=fadeIn" />
 </p>
 
 <p align="center">
-  ⚡ Full-Stack Engineer • Cross-Platform Builder • PWA Enjoyer  
-  Currently leveling up inside the Fleek universe 🚀
+  ⚡ Full-Stack Engineer • Cross-Platform Builder • TypeScript Enjoyer  
+  I build fast, scalable apps across web, mobile, and backend.
 </p>
 
 ---
 
-## ⚡ About Me
+## 👋 About Me
 
-Hey, I’m **Mouhib** - a full-stack engineer who likes building things that run **everywhere**:  
-web, mobile, desktop, edge… doesn’t matter. If it ships, I’m happy.
+I’m **Mouhib**, a full-stack engineer who enjoys turning complex ideas into clean, high-performance products.  
+I build across **web, mobile, desktop, backend, and edge environments**, with a strong leaning toward **typed systems** and **scalable architectures**.
 
-I lean heavily toward **cross-platform PWAs** and modern web stacks, but I also ship native-leaning experiences using whatever tools get the job done.
-
-Right now I’m deep in the Fleek tech stack, learning Bun, Tauri, Nix, and typed pipelines like it’s a speedrun.
-
----
-
-## 💻 What I Do
-
-### 🌐 Cross-Platform (My Core)
-- PWAs, NextJS, React, TypeScript, Tailwind
-
-### 🔧 Backend & APIs  
-- NodeJS, NestJS, Express, Supabase, Firebase, MongoDB  
-
-### 🖥️ Infra  
-- AWS, Cloudflare, Vercel, Railway, CI/CD, GitHub Actions  
-
-### 📱 Mobile (When needed)
-- React Native & Flutter  
-*(Not my identity - just something I can do when required.)*
+I like:
+- predictable, well-structured codebases  
+- strong typing and DX-focused tools  
+- fast iteration and clear communication  
+- systems that scale without drama  
 
 ---
 
-## 🧠 How I Think & Work
+## 🛠️ Tech I Work With
 
-I wasn’t always the cleanest coder 😄  
-But the deeper I get into typed systems, automations, and DX, the more I care about:
+### 🌐 Frontend & Cross-Platform  
+Next.js • React • TypeScript • Tailwind  
+PWAs • Multi-Screen UI • Modern Web Apps
 
-- clarity over cleverness  
-- strong typing everywhere  
-- structure that scales  
-- keeping future-me happy  
-- fast iteration with fewer bugs  
-- writing code that “feels good” to maintain  
+### 🔧 Backend  
+Node.js • NestJS • Express  
+Supabase • Firebase • PostgreSQL • Redis  
+Auth • Caching • Job Pipelines • API Architecture
 
-I’m fast, curious, communicative, and don’t run away when things break.
+### ☁️ Infrastructure  
+Cloudflare • AWS • Vercel • Railway  
+CI/CD • GitHub Actions • Edge-First Workloads
+
+### 📱 Mobile  
+React Native • Flutter  
+(Useful tools, not my core identity.)
 
 ---
 
-## 🌱 Right Now
+## 🚀 What I Focus On
 
-- learning Nix like it’s a Souls-level challenge ⚔️  
-- understanding Tauri + Bun + edge-first thinking  
-- solidifying cross-platform build patterns  
-- improving how I structure complex apps  
-- adopting stricter typing + cleaner pipelines  
+- typed, maintainable code  
+- cross-platform build patterns  
+- performance tuning and caching  
+- backend pipelines and async workers  
+- clean architecture and developer experience  
+
+I like learning fast and shipping even faster.
 
 ---
 
 ## 🔗 Contact
 
-🔗 **LinkedIn**: linkedin.com/in/mouhib-amin  
-📬 **Email**: mouhib.mukhida@gmail.com  
+**LinkedIn:** linkedin.com/in/mouhib-amin  
+**Email:** mouhib.mukhida@gmail.com  
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0D0D0D&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0D0D0D&height=110&section=footer" />
 </p>
