@@ -13,11 +13,13 @@
 
 ---
 
-### ⚽ Building FutbolConnect
-Global football recruitment platform. I own engineering + product architecture, and lead most of marketing and content on the side.
+### ⚙️ What I've solved
 
-### 🎬 Built LeadRole
-AI filmmaking platform orchestrating multiple AI vendors to put users in the lead role of their own scene. Built solo to land a job at AI video platform Fleek. It worked.
+- Orchestrated multiple AI vendors into a single coherent pipeline, from raw input to finished output
+- Built GPS + Kalman-filter-based sprint tracking that turns a phone's raw sensor noise into a reliable performance score
+- Designed a feature-first mobile architecture with a hard rule: zero domain logic in the client, everything provable and testable
+- Took products from empty repo to production and users, solo, more than once
+- Shipped a computer vision pipeline that scores physical human performance from raw video
 
 ---
 
@@ -50,8 +52,7 @@ AI filmmaking platform orchestrating multiple AI vendors to put users in the lea
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&hide_border=true" height="165"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=TheUnfamousProgrammer&layout=compact&theme=dark&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
