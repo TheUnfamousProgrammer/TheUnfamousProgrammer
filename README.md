@@ -1,67 +1,59 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0D0D0D&height=160&section=header&text=Mouhib%20Amin&fontSize=46&fontColor=FFFFFF&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D0D0D&height=160&section=header&text=Mouhib%20Amin&fontSize=46&fontColor=FFFFFF&animation=fadeIn" />
 </p>
 
 <p align="center">
-  ⚡ Full-Stack Engineer • Cross-Platform Builder • TypeScript Enjoyer  
-  I build fast, scalable apps across web, mobile, and backend.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F7F7F7&center=true&vCenter=true&width=520&lines=Co-Founder+%26+CTO+%40+FutbolConnect;Flutter+%2B+Full-Stack+Builder;Shipped+an+AI+filmmaking+platform+solo" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/mouhib-amin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:mouhib.mukhida@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
-## 👋 About Me
+### ⚽ Building FutbolConnect
+Global football recruitment platform. I own engineering + product architecture, and lead most of marketing and content on the side.
 
-I’m **Mouhib**, a full-stack engineer who enjoys turning complex ideas into clean, high-performance products.  
-I build across **web, mobile, desktop, backend, and edge environments**, with a strong leaning toward **typed systems** and **scalable architectures**.
-
-I like:
-- predictable, well-structured codebases  
-- strong typing and DX-focused tools  
-- fast iteration and clear communication  
-- systems that scale without drama  
-
----
-
-## 🛠️ Tech I Work With
-
-### 🌐 Frontend & Cross-Platform  
-Next.js • React • TypeScript • Tailwind  
-PWAs • Multi-Screen UI • Modern Web Apps
-
-### 🔧 Backend  
-Node.js • NestJS • Express  
-Supabase • Firebase • PostgreSQL • Redis  
-Auth • Caching • Job Pipelines • API Architecture
-
-### ☁️ Infrastructure  
-Cloudflare • AWS • Vercel • Railway  
-CI/CD • GitHub Actions • Edge-First Workloads
-
-### 📱 Mobile  
-React Native • Flutter  
-(Useful tools, not my core identity.)
-
----
-
-## 🚀 What I Focus On
-
-- typed, maintainable code  
-- cross-platform build patterns  
-- performance tuning and caching  
-- backend pipelines and async workers  
-- clean architecture and developer experience  
-
-I like learning fast and shipping even faster.
-
----
-
-## 🔗 Contact
-
-**LinkedIn:** linkedin.com/in/mouhib-amin  
-**Email:** mouhib.mukhida@gmail.com  
+### 🎬 Built LeadRole
+AI filmmaking platform orchestrating multiple AI vendors to put users in the lead role of their own scene. Built solo to land a job at AI video platform Fleek. It worked.
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0D0D0D&height=110&section=footer" />
+  <b>Core stack</b><br/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>Backend & data</b><br/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>Infra</b><br/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true&count_private=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D0D0D&height=100&section=footer" />
 </p>
